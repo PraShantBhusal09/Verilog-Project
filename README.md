@@ -1,5 +1,4 @@
 # Verilog-
-# Verilog Projects
 
 This repository contains my Verilog HDL projects developed for learning and digital system design.
 
