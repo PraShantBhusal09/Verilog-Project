@@ -1,0 +1,95 @@
+$date
+	Wed Jul 15 00:08:30 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module cu_tb $end
+$var wire 3 ! writereg [2:0] $end
+$var wire 3 " readreg2 [2:0] $end
+$var wire 3 # readreg1 [2:0] $end
+$var wire 1 $ enable_write $end
+$var wire 2 % aluop [1:0] $end
+$var reg 16 & ins [15:0] $end
+$scope module DUT $end
+$var wire 16 ' ins [15:0] $end
+$var wire 4 ( opcode [3:0] $end
+$var reg 2 ) aluop [1:0] $end
+$var reg 1 $ enable_write $end
+$var reg 3 * readreg1 [2:0] $end
+$var reg 3 + readreg2 [2:0] $end
+$var reg 3 , writereg [2:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+b11 ,
+b10 +
+b1 *
+b0 )
+b0 (
+b1010011000 '
+b1010011000 &
+b0 %
+1$
+b1 #
+b10 "
+b11 !
+$end
+#10000
+b1 %
+b1 )
+1$
+b11 !
+b11 ,
+b10 "
+b10 +
+b1 #
+b1 *
+b1 (
+b1001010011000 &
+b1001010011000 '
+#20000
+b10 %
+b10 )
+1$
+b11 !
+b11 ,
+b10 "
+b10 +
+b1 #
+b1 *
+b10 (
+b10001010011000 &
+b10001010011000 '
+#30000
+b11 %
+b11 )
+1$
+b11 !
+b11 ,
+b10 "
+b10 +
+b1 #
+b1 *
+b11 (
+b11001010011000 &
+b11001010011000 '
+#40000
+b0 %
+b0 )
+1$
+b11 !
+b11 ,
+b0 "
+b0 +
+b1 #
+b1 *
+b100 (
+b100001000011000 &
+b100001000011000 '
+#50000
