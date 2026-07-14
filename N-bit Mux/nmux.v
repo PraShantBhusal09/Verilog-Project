@@ -9,6 +9,7 @@ module mux_n(
 
 always @(*) begin
     out = in[sel];
+    
 end
 
 endmodule

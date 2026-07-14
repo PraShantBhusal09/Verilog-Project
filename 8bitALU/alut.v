@@ -8,8 +8,35 @@ module alu_tb;
 
     wire [7:0] out;
 
+// Simple ALU model to drive 'out' for the testbench
+module alu(
+    input [7:0] a,
+    input [7:0] b,
+    input [2:0] op,
+    input en,
+    output reg [7:0] out
+);
+    always @(*) begin
+        if (!en) begin
+            out = 8'd0;
+        end else begin
+            case (op)
+                3'b000: out = a + b;        // Addition
+                3'b001: out = a - b;        // Subtraction
+                3'b010: out = a & b;        // AND
+                3'b011: out = a | b;        // OR
+                3'b100: out = a ^ b;        // XOR
+                3'b101: out = ~a;           // NOT (on A)
+                3'b110: out = a + 1;        // Increment A
+                3'b111: out = a - 1;        // Decrement A
+                default: out = 8'd0;
+            endcase
+        end
+    end
+endmodule
+
   
-    alu DUT (
+      alu DUT (
         .a(a),
         .b(b),
         .op(op),
